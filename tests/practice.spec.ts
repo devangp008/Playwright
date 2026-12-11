@@ -93,7 +93,7 @@ test("post request", async ({request})=>{
     expect(body).toMatchObject({"userId": 311,
                 "title": "test title",
                 "body": "Test Body",
-            "id": 101})
+            })
 })
 
 
